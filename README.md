@@ -35,8 +35,8 @@ I'm a Computer Engineering student at **Kantipur Engineering College, Nepal**, p
 | [Hand-Gesture](https://github.com/SamipPandey/Hand-Gesture) | Hand gesture recognition using Python. |
 | [Image Authenticity Verification](https://github.com/SamipPandey/Image-Authenticity-Verification) | A web project exploring image verification. |
 | [Second-Semester-Project](https://github.com/SamipPandey/Second-Semester-Project) | C++ coursework and project development. |
-| [Second-semester (KEC)](https://github.com/SamipPandey-kec/Second-semester) | College coursework and experiments. |
-| [SnakeGame-models](https://github.com/SamipPandey/SnakeGame-models) | A C++ Snake Game-related project. |
+| [Caelestia-Music-Integration](https://github.com/SamipPandey/calestia-music-integration) | Music visualizers, animated lyrics. |
+| [Seasonal-taskbar](https://github.com/SamipPandey/Seasonal-taskbar) | Animations for the task bar on Hyprland that change with the calendar. |
 
 ## 📊 GitHub Overview
 
